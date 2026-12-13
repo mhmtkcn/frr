@@ -13,6 +13,11 @@ protocols. It runs on nearly all distributions of Linux and BSD and
 supports all modern CPU architectures. The project website is
 [frrouting.org](https://frrouting.org/).
 
+> **Before deploying this fork.** Use this fork at your own risk. We
+> recommend testing each release in a staging environment that mirrors
+> production. In particular, verify routing policies, failover and rollback in
+> an isolated lab.
+
 FRR currently supports the following protocols:
 
 * BGP
